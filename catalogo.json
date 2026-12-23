@@ -1,3 +1,4 @@
 {"brains": [
-  {"nome": "Roblox Studio", "descricao": "Perguntas sobre Luau e Studio", "arquivo": "RobloxStudioBasics.brain"}
+  {"nome": "Roblox Studio", "descricao": "Perguntas sobre Luau e Studio", "arquivo": "RobloxStudioBasics.brain"},
+  {"nome": "Essenciais", "descricao": "Um contexto geral para dar a IA uma melhor comunicação com o usuario", "arquivo": "Essencial.brain"},
 ]}
