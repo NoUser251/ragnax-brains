@@ -1,0 +1,64 @@
+{
+ "pares": [
+  [
+   "O que é HTML, CSS e JavaScript?",
+   "HTML define a estrutura, CSS a aparência e JavaScript o comportamento da página."
+  ],
+  [
+   "Qual a diferença entre front-end e back-end?",
+   "Front-end roda no navegador do usuário; back-end roda no servidor e cuida de regras, dados e autenticação."
+  ],
+  [
+   "O que é uma API REST?",
+   "Uma interface sobre HTTP organizada em recursos (URLs) e métodos: GET lê, POST cria, PUT ou PATCH altera, DELETE apaga."
+  ],
+  [
+   "O que significam os códigos de status HTTP?",
+   "2xx sucesso, 3xx redirecionamento, 4xx erro do cliente (401, 403, 404) e 5xx erro do servidor."
+  ],
+  [
+   "Como fazer uma requisição com fetch em JavaScript?",
+   "const r = await fetch(url); if (!r.ok) throw new Error(r.status); const dados = await r.json();"
+  ],
+  [
+   "Qual a diferença entre let, const e var?",
+   "const não pode ser reatribuída, let pode e vale no bloco. var vale na função e é melhor evitar."
+  ],
+  [
+   "O que é o DOM?",
+   "A representação da página em árvore de objetos que o JavaScript pode ler e alterar."
+  ],
+  [
+   "O que é erro de CORS?",
+   "O navegador bloqueia a resposta de outra origem. O servidor precisa enviar Access-Control-Allow-Origin liberando a sua origem."
+  ],
+  [
+   "O que são cookies, localStorage e sessionStorage?",
+   "Cookies vão ao servidor nas requisições; localStorage fica no navegador até ser apagado; sessionStorage dura enquanto a aba está aberta."
+  ],
+  [
+   "O que é um framework front-end?",
+   "Ferramenta que organiza a interface em componentes, como React, Vue, Angular e Svelte."
+  ],
+  [
+   "Como publicar um site de graça?",
+   "Para sites estáticos: GitHub Pages, Netlify, Vercel ou Cloudflare Pages, respeitando os limites do plano grátis."
+  ],
+  [
+   "O que é domínio e hospedagem?",
+   "Domínio é o endereço (exemplo.com). Hospedagem é o servidor onde o site fica. O DNS liga um ao outro."
+  ],
+  [
+   "Por que usar HTTPS?",
+   "Criptografa a comunicação, protege dados e é exigido por vários recursos do navegador."
+  ],
+  [
+   "O que são Core Web Vitals?",
+   "Métricas de experiência: LCP (carregamento, até 2,5 s), INP (resposta, até 200 ms) e CLS (estabilidade visual, até 0,1)."
+  ],
+  [
+   "Como melhorar o SEO de um site?",
+   "Conteúdo útil, títulos e descrições claros, HTML semântico, versão para celular, carregamento rápido e links internos."
+  ]
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "pares": [
+  [
+   "Como criar um ambiente virtual em Python?",
+   "Rode python -m venv .venv. Ative no Windows com .venv\\Scripts\\activate e no Linux ou Mac com source .venv/bin/activate."
+  ],
+  [
+   "Como instalar uma biblioteca Python?",
+   "Use python -m pip install nome-da-biblioteca, de preferência dentro de um ambiente virtual."
+  ],
+  [
+   "Qual a diferença entre lista e tupla?",
+   "Lista [1, 2] pode ser alterada. Tupla (1, 2) é imutável."
+  ],
+  [
+   "Como ler um arquivo em Python?",
+   "with open(\"a.txt\", encoding=\"utf-8\") as f: texto = f.read()"
+  ],
+  [
+   "Como escrever em um arquivo em Python?",
+   "with open(\"a.txt\", \"w\", encoding=\"utf-8\") as f: f.write(\"olá\"). Use \"a\" para acrescentar sem apagar."
+  ],
+  [
+   "Como tratar erros em Python?",
+   "Use try e except com o erro específico: try: n = int(x) except ValueError: print(\"número inválido\"), cada bloco em sua linha."
+  ],
+  [
+   "O que é list comprehension?",
+   "Uma forma curta de criar listas: quadrados = [n*n for n in range(10) if n % 2 == 0]"
+  ],
+  [
+   "Como usar f-string?",
+   "Coloque f antes das aspas e variáveis entre chaves: f\"Olá, {nome}! Total: {valor:.2f}\""
+  ],
+  [
+   "Como ler e salvar JSON em Python?",
+   "import json. json.loads(texto) converte texto em objeto; json.dumps(obj, ensure_ascii=False) faz o contrário."
+  ],
+  [
+   "Como criar uma classe em Python?",
+   "class Pessoa: e dentro def __init__(self, nome): self.nome = nome"
+  ],
+  [
+   "O que são *args e **kwargs?",
+   "*args recebe argumentos posicionais extras como tupla; **kwargs recebe argumentos nomeados extras como dicionário."
+  ],
+  [
+   "O que significa if __name__ == \"__main__\"?",
+   "O bloco só roda quando o arquivo é executado direto, não quando é importado."
+  ],
+  [
+   "Como resolver ModuleNotFoundError?",
+   "A biblioteca não está instalada no Python que está rodando. Ative o ambiente certo e use python -m pip install nome."
+  ],
+  [
+   "Como resolver IndentationError?",
+   "A indentação está inconsistente. Use 4 espaços por nível e não misture tab com espaço."
+  ],
+  [
+   "Como transformar um script Python em exe?",
+   "Instale o PyInstaller e rode pyinstaller --onefile programa.py. O executável aparece na pasta dist."
+  ],
+  [
+   "Como não travar a interface no Tkinter?",
+   "Faça o trabalho demorado em uma thread e atualize a tela pela thread principal, por exemplo com after()."
+  ]
+ ]
+}

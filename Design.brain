@@ -1,0 +1,56 @@
+{
+ "pares": [
+  [
+   "Quais são os princípios do design?",
+   "Contraste, alinhamento, repetição, proximidade, hierarquia, equilíbrio e espaço em branco."
+  ],
+  [
+   "O que é hierarquia visual?",
+   "Organizar os elementos para o olho ver primeiro o mais importante, usando tamanho, peso, cor e posição."
+  ],
+  [
+   "O que é espaço em branco?",
+   "O respiro entre elementos. Melhora a leitura e destaca o que importa; não precisa ser branco."
+  ],
+  [
+   "Como escolher uma paleta de cores?",
+   "Comece com uma cor principal, neutros para fundo e texto e uma cor de destaque. A regra 60-30-10 ajuda."
+  ],
+  [
+   "O que são cores complementares e análogas?",
+   "Complementares ficam opostas no círculo cromático e dão contraste; análogas são vizinhas e dão harmonia."
+  ],
+  [
+   "Qual a diferença entre RGB e CMYK?",
+   "RGB é luz, usado em telas. CMYK é tinta, usado em impressão."
+  ],
+  [
+   "Qual a diferença entre vetor e bitmap?",
+   "Vetor (SVG, AI) amplia sem perder qualidade. Bitmap (PNG, JPG) é feito de pixels e perde nitidez ao ampliar."
+  ],
+  [
+   "Como combinar fontes?",
+   "Use no máximo duas famílias: uma para títulos e outra legível para texto, com contraste claro entre elas."
+  ],
+  [
+   "Qual a diferença entre serifa e sem serifa?",
+   "Serifadas têm pequenos traços nas pontas e passam tradição; sem serifa são mais limpas e comuns em telas."
+  ],
+  [
+   "Como fazer um bom logo?",
+   "Simples, reconhecível pequeno e em uma cor só, ligado à marca. Entregue em vetor, com variações."
+  ],
+  [
+   "O que é identidade visual?",
+   "O conjunto de logo, cores, fontes, imagens e regras de uso que torna a marca reconhecível."
+  ],
+  [
+   "Qual formato de imagem usar?",
+   "SVG para logos e ícones, PNG para transparência, JPG para fotos, WebP para sites e PDF para impressão."
+  ],
+  [
+   "O que é briefing de design?",
+   "Documento com objetivo, público, mensagem, referências, prazo e entregas antes de começar a criar."
+  ]
+ ]
+}

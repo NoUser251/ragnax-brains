@@ -1,0 +1,76 @@
+{
+ "pares": [
+  [
+   "O que é uma variável?",
+   "É um nome que guarda um valor na memória para ser usado e alterado pelo programa. Ex.: idade = 20."
+  ],
+  [
+   "O que é uma função?",
+   "É um bloco de código com nome que faz uma tarefa, pode receber parâmetros e devolver um resultado. Evita repetição."
+  ],
+  [
+   "Qual a diferença entre if e switch?",
+   "O if testa qualquer condição; o switch (ou match) compara um mesmo valor com várias opções e fica mais legível."
+  ],
+  [
+   "Qual a diferença entre for e while?",
+   "Use for quando vai percorrer uma coleção ou repetir um número conhecido de vezes; while quando repete até uma condição mudar."
+  ],
+  [
+   "O que é um array ou lista?",
+   "Uma coleção ordenada de valores acessados pela posição (índice), que geralmente começa em 0. No Lua começa em 1."
+  ],
+  [
+   "O que é um dicionário ou hash map?",
+   "Guarda pares chave e valor. Buscar pela chave é, em média, muito rápido: O(1)."
+  ],
+  [
+   "O que é recursão?",
+   "Quando uma função chama a si mesma. Precisa de um caso base para parar, senão estoura a pilha."
+  ],
+  [
+   "O que é notação Big O?",
+   "Descreve como o tempo ou a memória de um algoritmo cresce com o tamanho da entrada. O(1) constante, O(log n), O(n), O(n log n), O(n²)."
+  ],
+  [
+   "O que é busca binária?",
+   "Procura em uma lista ordenada dividindo o intervalo ao meio a cada passo. Custa O(log n)."
+  ],
+  [
+   "Qual a diferença entre pilha e fila?",
+   "Pilha (stack): o último a entrar é o primeiro a sair. Fila (queue): o primeiro a entrar é o primeiro a sair."
+  ],
+  [
+   "O que é programação orientada a objetos?",
+   "Organiza o código em objetos com dados e métodos. Pilares: encapsulamento, abstração, herança e polimorfismo."
+  ],
+  [
+   "Como depurar um erro no código?",
+   "1) Reproduza o erro. 2) Leia a mensagem e a linha. 3) Isole a parte suspeita. 4) Use prints ou depurador. 5) Corrija a causa e teste de novo."
+  ],
+  [
+   "O que é código limpo?",
+   "Código fácil de ler e mudar: nomes claros, funções pequenas, sem repetição e sem complexidade desnecessária."
+  ],
+  [
+   "O que significam DRY, KISS e YAGNI?",
+   "DRY: não se repita. KISS: mantenha simples. YAGNI: não construa o que ainda não precisa."
+  ],
+  [
+   "O que é SOLID?",
+   "Cinco princípios: responsabilidade única, aberto/fechado, substituição de Liskov, segregação de interfaces e inversão de dependência."
+  ],
+  [
+   "O que é um teste unitário?",
+   "Um teste automático de uma parte pequena do código, como uma função, comparando o resultado obtido com o esperado."
+  ],
+  [
+   "Qual a diferença entre compilada e interpretada?",
+   "A compilada é traduzida antes de executar; a interpretada é executada por um interpretador. Muitas linguagens misturam os dois."
+  ],
+  [
+   "Como começar a aprender programação?",
+   "Escolha uma linguagem (Python é boa opção), aprenda variáveis, condições, laços e funções, e faça pequenos projetos."
+  ]
+ ]
+}

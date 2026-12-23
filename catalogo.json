@@ -1,4 +1,81 @@
-{"brains": [
-  {"nome": "Roblox Studio", "descricao": "Perguntas sobre Luau e Studio", "arquivo": "RobloxStudioBasics.brain"},
-  {"nome": "Essenciais", "descricao": "Um contexto geral para dar a IA uma melhor comunicação com o usuario", "arquivo": "Essencial.brain"}
-]}
+{
+  "brains": [
+    {
+      "nome": "Roblox Studio",
+      "descricao": "Perguntas sobre Luau e Studio",
+      "arquivo": "RobloxStudioBasics.brain"
+    },
+    {
+      "nome": "Programação",
+      "descricao": "Lógica, algoritmos, boas práticas e depuração",
+      "arquivo": "Programacao.brain",
+      "versao": "1"
+    },
+    {
+      "nome": "Python",
+      "descricao": "Sintaxe, bibliotecas e problemas comuns de Python",
+      "arquivo": "Python.brain",
+      "versao": "1"
+    },
+    {
+      "nome": "Desenvolvimento Web",
+      "descricao": "HTML, CSS, JavaScript, APIs e publicação de sites",
+      "arquivo": "DesenvolvimentoWeb.brain",
+      "versao": "1"
+    },
+    {
+      "nome": "Design",
+      "descricao": "Fundamentos de design gráfico, cores e tipografia",
+      "arquivo": "Design.brain",
+      "versao": "1"
+    },
+    {
+      "nome": "Web Design",
+      "descricao": "UX, UI, layout responsivo e acessibilidade",
+      "arquivo": "WebDesign.brain",
+      "versao": "1"
+    },
+    {
+      "nome": "Startups",
+      "descricao": "Ideia, MVP, validação, métricas e investimento",
+      "arquivo": "Startups.brain",
+      "versao": "1"
+    },
+    {
+      "nome": "Gerenciamento de Projetos",
+      "descricao": "Scrum, Kanban, prazos, riscos e tarefas",
+      "arquivo": "GerenciamentoDeProjetos.brain",
+      "versao": "1"
+    },
+    {
+      "nome": "Gestão",
+      "descricao": "Liderança, equipes, processos e finanças do negócio",
+      "arquivo": "Gestao.brain",
+      "versao": "1"
+    },
+    {
+      "nome": "Marketing",
+      "descricao": "Público, conteúdo, funil e divulgação",
+      "arquivo": "Marketing.brain",
+      "versao": "1"
+    },
+    {
+      "nome": "Git",
+      "descricao": "Controle de versão e GitHub",
+      "arquivo": "Git.brain",
+      "versao": "1"
+    },
+    {
+      "nome": "Banco de Dados",
+      "descricao": "SQL, modelagem e SQLite",
+      "arquivo": "BancoDeDados.brain",
+      "versao": "1"
+    },
+    {
+      "nome": "Segurança",
+      "descricao": "Proteção de contas, sites e aplicativos",
+      "arquivo": "Seguranca.brain",
+      "versao": "1"
+    }
+  ]
+}

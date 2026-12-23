@@ -1,0 +1,36 @@
+{
+ "pares": [
+  [
+   "O que é Git e GitHub?",
+   "Git controla versões do código; GitHub hospeda repositórios Git e ajuda na colaboração."
+  ],
+  [
+   "Como começar um repositório Git?",
+   "git init, git add ., git commit -m \"primeiro commit\""
+  ],
+  [
+   "Como enviar o projeto para o GitHub?",
+   "git remote add origin URL, depois git branch -M main e git push -u origin main"
+  ],
+  [
+   "Como criar e trocar de branch?",
+   "git switch -c nome cria e entra; git switch nome troca."
+  ],
+  [
+   "Como desfazer o último commit mantendo os arquivos?",
+   "git reset --soft HEAD~1. Evite em commits já compartilhados; neles use git revert."
+  ],
+  [
+   "Como resolver conflito de merge?",
+   "Abra os arquivos marcados, escolha o conteúdo certo, apague as marcas <<<<<<<, ======= e >>>>>>>, faça git add e conclua com commit."
+  ],
+  [
+   "Para que serve o .gitignore?",
+   "Lista arquivos que o Git não deve rastrear, como senhas, .env, ambientes virtuais e builds."
+  ],
+  [
+   "O que é pull request?",
+   "Um pedido para revisar e juntar as mudanças de uma branch em outra."
+  ]
+ ]
+}

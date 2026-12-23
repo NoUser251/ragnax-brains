@@ -1,0 +1,56 @@
+{
+ "pares": [
+  [
+   "O que é uma startup?",
+   "Uma empresa que busca um modelo de negócio repetível e escalável em um cenário de muita incerteza."
+  ],
+  [
+   "Como validar uma ideia de negócio?",
+   "Converse com o público sobre problemas reais, teste com uma oferta simples e veja se pagam ou se comprometem."
+  ],
+  [
+   "O que é MVP?",
+   "Produto mínimo viável: a menor versão que permite testar a principal hipótese com usuários reais."
+  ],
+  [
+   "O que é product-market fit?",
+   "Quando o produto atende uma necessidade forte: as pessoas usam, voltam, pagam e indicam."
+  ],
+  [
+   "O que é pivotar?",
+   "Mudar de estratégia com base no que foi aprendido, como trocar de público ou de problema."
+  ],
+  [
+   "O que é bootstrapping?",
+   "Crescer com recursos próprios e receita dos clientes, sem investidores."
+  ],
+  [
+   "Qual a diferença entre investidor anjo e venture capital?",
+   "Anjo investe o próprio dinheiro, geralmente no começo. Venture capital é um fundo que investe valores maiores buscando alto retorno."
+  ],
+  [
+   "O que é CAC e LTV?",
+   "CAC é o custo para conquistar um cliente; LTV é quanto ele gera durante o relacionamento. Uma referência comum é LTV pelo menos 3 vezes o CAC."
+  ],
+  [
+   "O que é churn?",
+   "A taxa de clientes que cancelam em um período: perdidos divididos pelo total no início."
+  ],
+  [
+   "O que é MRR?",
+   "Receita recorrente mensal, comum em assinaturas."
+  ],
+  [
+   "O que é burn rate e runway?",
+   "Burn rate é quanto se gasta além do que entra por mês. Runway é o caixa dividido pelo burn: os meses que restam."
+  ],
+  [
+   "O que é Business Model Canvas?",
+   "Um quadro com 9 blocos: clientes, proposta de valor, canais, relacionamento, receitas, recursos, atividades, parceiros e custos."
+  ],
+  [
+   "Como fazer um pitch?",
+   "Problema, solução, mercado, modelo de negócio, tração, concorrência, time e o que você está pedindo."
+  ]
+ ]
+}

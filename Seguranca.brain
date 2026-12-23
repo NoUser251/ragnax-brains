@@ -1,0 +1,36 @@
+{
+ "pares": [
+  [
+   "Como criar uma senha forte?",
+   "Use uma senha longa e diferente em cada conta, guardada em um gerenciador, e ative a verificação em duas etapas."
+  ],
+  [
+   "Como guardar senhas de usuários no sistema?",
+   "Nunca em texto puro. Use hash próprio para senhas, como Argon2, bcrypt ou scrypt, com sal."
+  ],
+  [
+   "Como evitar SQL injection?",
+   "Use consultas parametrizadas; nunca monte SQL juntando texto digitado pelo usuário."
+  ],
+  [
+   "O que é XSS?",
+   "Injeção de script em páginas. Evite escapando a saída e não usando innerHTML com dados do usuário."
+  ],
+  [
+   "O que é phishing?",
+   "Golpe que imita alguém de confiança para roubar dados. Confira o endereço e desconfie de urgência."
+  ],
+  [
+   "Onde guardar chaves de API?",
+   "Em variáveis de ambiente ou cofre de segredos, nunca no código ou no repositório."
+  ],
+  [
+   "Vazei uma chave de API, o que fazer?",
+   "Revogue e gere outra imediatamente, verifique o uso indevido e remova do código. Apagar o commit não basta."
+  ],
+  [
+   "Como fazer backup seguro?",
+   "Regra 3-2-1: três cópias, em dois tipos de mídia, uma fora do local. Teste a restauração."
+  ]
+ ]
+}

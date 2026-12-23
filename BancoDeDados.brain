@@ -1,0 +1,40 @@
+{
+ "pares": [
+  [
+   "O que é um banco de dados relacional?",
+   "Guarda dados em tabelas ligadas por chaves, consultadas com SQL. Ex.: PostgreSQL, MySQL e SQLite."
+  ],
+  [
+   "Como fazer uma consulta SELECT em SQL?",
+   "SELECT nome, email FROM usuarios WHERE ativo = 1 ORDER BY nome LIMIT 10;"
+  ],
+  [
+   "Como inserir, atualizar e apagar em SQL?",
+   "INSERT INTO t (a) VALUES (1); UPDATE t SET a = 2 WHERE id = 1; DELETE FROM t WHERE id = 1; Não esqueça o WHERE."
+  ],
+  [
+   "O que é chave primária e chave estrangeira?",
+   "A primária identifica cada linha; a estrangeira aponta para a chave de outra tabela."
+  ],
+  [
+   "O que é JOIN em SQL?",
+   "Junta tabelas. INNER JOIN traz só as correspondências; LEFT JOIN traz tudo da esquerda."
+  ],
+  [
+   "O que é um índice no banco?",
+   "Estrutura que acelera buscas, mas ocupa espaço e torna as gravações um pouco mais lentas."
+  ],
+  [
+   "O que é normalização?",
+   "Organizar tabelas para evitar dados repetidos e inconsistentes."
+  ],
+  [
+   "Qual a diferença entre SQL e NoSQL?",
+   "SQL usa tabelas com esquema definido; NoSQL usa modelos como documentos, chave-valor ou grafos."
+  ],
+  [
+   "Quando usar SQLite?",
+   "Em aplicativos locais, protótipos e sites pequenos: é um arquivo só e não precisa de servidor."
+  ]
+ ]
+}

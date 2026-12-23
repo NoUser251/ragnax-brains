@@ -1,0 +1,56 @@
+{
+ "pares": [
+  [
+   "Qual a diferença entre UX e UI?",
+   "UX é a experiência completa de uso; UI é a parte visual e interativa da tela."
+  ],
+  [
+   "O que é design responsivo?",
+   "O layout se adapta a celular, tablet e computador com medidas flexíveis, flexbox, grid e media queries."
+  ],
+  [
+   "O que é mobile first?",
+   "Projetar primeiro para a tela pequena e depois ampliar, priorizando o essencial."
+  ],
+  [
+   "Quando usar flexbox ou grid?",
+   "Flexbox organiza em uma direção (linha ou coluna); grid organiza linhas e colunas juntas."
+  ],
+  [
+   "Como centralizar uma div?",
+   "No elemento pai: display: grid; place-items: center; e dê altura ao pai se quiser centralizar na vertical."
+  ],
+  [
+   "O que é wireframe e protótipo?",
+   "Wireframe é o esboço da estrutura, sem acabamento. Protótipo simula a navegação para testar antes de programar."
+  ],
+  [
+   "Qual o contraste mínimo de texto acessível?",
+   "Pela WCAG nível AA: 4,5:1 para texto normal e 3:1 para texto grande."
+  ],
+  [
+   "Como deixar um site acessível?",
+   "HTML semântico, texto alternativo em imagens, navegação por teclado, foco visível, bom contraste e rótulos em formulários."
+  ],
+  [
+   "Como fazer uma boa landing page?",
+   "Título claro com o benefício, subtítulo, um botão principal, prova social, explicação curta e dúvidas frequentes."
+  ],
+  [
+   "O que é CTA?",
+   "Chamada para ação: o botão ou link que leva ao objetivo, com verbo claro, como \"Criar conta grátis\"."
+  ],
+  [
+   "Qual tamanho de fonte usar no site?",
+   "Cerca de 16 px no texto, altura de linha perto de 1,5 e linhas de 45 a 75 caracteres."
+  ],
+  [
+   "Como melhorar um formulário?",
+   "Peça só o necessário, use uma coluna, rótulos visíveis e mensagens de erro que expliquem como corrigir."
+  ],
+  [
+   "O que é teste de usabilidade?",
+   "Observar pessoas fazendo tarefas reais no produto para achar dificuldades. Cerca de 5 usuários já revelam muitas."
+  ]
+ ]
+}

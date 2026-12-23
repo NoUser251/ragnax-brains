@@ -1,0 +1,52 @@
+{
+ "pares": [
+  [
+   "O que é um projeto?",
+   "Um esforço temporário, com início e fim, para criar um resultado único."
+  ],
+  [
+   "O que é Scrum?",
+   "Um framework ágil com ciclos curtos (sprints), papéis de Product Owner, Scrum Master e Developers, e entregas frequentes."
+  ],
+  [
+   "Quais são os eventos do Scrum?",
+   "Sprint, Planning, Daily, Review e Retrospectiva."
+  ],
+  [
+   "O que é Kanban?",
+   "Um método visual com colunas como A fazer, Fazendo e Feito, limitando o trabalho em andamento."
+  ],
+  [
+   "O que é backlog?",
+   "A lista ordenada por prioridade do que ainda precisa ser feito."
+  ],
+  [
+   "Como definir o escopo de um projeto?",
+   "Escreva objetivo, entregas, o que fica de fora, critérios de aceite, prazo e responsáveis."
+  ],
+  [
+   "Como estimar prazos?",
+   "Divida em tarefas pequenas, compare com trabalhos anteriores, considere dependências e reserve margem para imprevistos."
+  ],
+  [
+   "Como gerenciar riscos?",
+   "Liste os riscos, avalie probabilidade e impacto, defina um responsável e um plano de resposta e revise sempre."
+  ],
+  [
+   "O que é caminho crítico?",
+   "A sequência de tarefas dependentes que define a duração do projeto; atraso nela atrasa tudo."
+  ],
+  [
+   "O que é a matriz RACI?",
+   "Define quem é Responsável, quem Aprova, quem é Consultado e quem é Informado em cada entrega."
+  ],
+  [
+   "Como priorizar tarefas?",
+   "Use impacto contra esforço, matriz de Eisenhower ou MoSCoW (deve, deveria, poderia e não terá)."
+  ],
+  [
+   "O que é uma meta SMART?",
+   "Específica, mensurável, alcançável, relevante e com prazo."
+  ]
+ ]
+}
